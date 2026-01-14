@@ -32,14 +32,6 @@
 
 
 
-
-
-
-
-
-
-
-
 # **Conclusion**
 
 ###### **This project demonstrates the use of Power BI to analyze e-commerce sales data and transform raw data into meaningful business insights. The interactive dashboard enables stakeholders to track key performance indicators, identify sales trends, and make data-driven decisions to improve business performance.**
